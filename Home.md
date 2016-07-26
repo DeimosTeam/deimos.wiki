@@ -18,7 +18,7 @@
  * Shaders
  * Shader programs
  * Buffers
-* Vector/Matrix library
+* ~~Vector/Matrix library~~ JOML
 * Texture/material loading
 * Model loading
 
