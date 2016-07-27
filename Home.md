@@ -4,6 +4,7 @@
 * Rendering <-- Anders
 * Entity system
  * How to handle IDs in general?
+ * Add ability to enable/disable entities
 
 ### Components
 * Material
