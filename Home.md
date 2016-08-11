@@ -1,5 +1,8 @@
 # The great Deimos TODO list! :)
 
+## MUST haves
+* Architectural discussion
+
 ## Mandatory 
 
 ### Core stuff
