@@ -1,10 +1,19 @@
 # The great Deimos TODO list! :)
 
+## Mandatory 
+
 ### Core stuff
-* Rendering <-- Anders
 * Entity system
  * How to handle IDs in general?
  * Add ability to enable/disable entities
+
+### Rendering
+* Forward rendering
+* Deffered 
+* Ambient occlusion
+
+### Structures
+* scene graph
 
 ### Components
 * Material
@@ -13,6 +22,11 @@
 * Mouse
 * Transform (Used for scene graph)
 * Position (3D vector)
+
+### Maps
+* Shadow mapping
+* normal mapping
+* parallax mapping
 
 ### Utility
 * OpenGL
@@ -23,5 +37,13 @@
 * Texture/material loading
 * Model loading
 
-### Some time in the future
-* ...
+# Advanced (Some time in the future)
+
+### Maps
+* reflective shadow maps
+* translucent shadow maps
+* bloom effects
+
+### Rendering
+* Voxel cone tracing
+* Path tracing
